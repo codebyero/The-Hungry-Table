@@ -1,0 +1,327 @@
+body{
+	margin: 0;
+	font-family: "Amatic SC", sans-serif;
+	background-color: black;
+	line-height: 1.5;
+}
+h1{
+	margin: 0;
+}
+.section-title{
+	padding-top: 64px;
+	padding-bottom: 64px;
+}
+.section-title-text{
+	font-size: 64px;
+	text-align: center;
+	color: white;
+	font-weight: 400;
+}
+.menu_section{
+	border-color: #616161;
+	border: 1px solid #ccc;
+	text-align: center;
+	max-width: 980px;
+	margin-right: auto;
+	margin-left: auto;
+	color: white;
+	display: flex;
+	justify-content: center;
+}
+.menu_button.active{
+	background-color:  rgb(255, 0, 38);
+}
+.menu_button{
+	width: 100%;
+	color: white;
+	background-color: black;
+	border: none;
+	cursor: pointer;
+	font-size: 32px;
+	font-family: "Amatic SC", sans-serif;
+	font-weight: 400;
+	padding: 0px 32px;
+}
+.always_on_button{
+	width: 100%;
+	color: white;
+	background-color: rgb(255, 0, 38);
+	border: none;
+	cursor: pointer;
+	font-size: 32px;
+	font-family: "Amatic SC", sans-serif;
+	font-weight: 400;
+	padding: 12px 24px;
+}
+.always_on_button:hover{
+	background-color: rgb(255, 0, 38);
+}
+.menu_button:hover{
+	background-color: rgb(255, 0, 38);
+}
+.pizza_assortiments.active{
+	background-color: white;
+}
+.pizza_assortiments{
+	font-family: "Amatic SC", sans-serif;
+	font-weight: 400;
+	background-color: white;
+	max-width: 980px;
+	margin-right: auto;
+	margin-left: auto;
+}
+.pasta_assortiments{
+	display: none;
+	font-family: "Amatic SC", sans-serif;
+	font-weight: 400;
+	background-color: white;
+	max-width: 980px;
+	margin-right: auto;
+	margin-left: auto;
+}
+.starter_assortiments{
+	display: none;
+	font-family: "Amatic SC", sans-serif;
+	font-weight: 400;
+	background-color: white;
+	max-width: 980px;
+	margin-right: auto;
+	margin-left: auto;
+}
+.price{
+	background-color: gray;
+	border-radius: 4px;
+	color: white;
+	padding-left: 8px;
+	padding-right: 8px;
+	position: absolute;
+	right: 0;
+}
+.description{
+	color: #757575;
+}
+.border{
+	border: 0;
+	border-top: 1px solid #eee;
+	margin: 20px 0;
+}
+.hot_price{
+	background-color: red;
+	border-radius: 4px;
+	color: white;
+	padding-left: 8px;
+	padding-right: 8px;
+}
+.title{
+	padding-left: 16px;
+	position: relative;
+}
+.always_off_button{
+	background-color: black;
+}
+.navbar{
+	display: flex;
+	align-items: center;
+	top: 0;
+	position: fixed;
+	z-index: 1;
+	background-color: black;
+	font-size: 24px;
+	width: 100%;
+	opacity: 0.60;
+	height: 52px;
+}
+.nav_link{
+	text-decoration-line: none;
+	color: white;
+	padding: 8px 16px;
+}
+.navbar:hover{
+	opacity: 1;
+}
+.nav_link:hover{
+	background-color: whitesmoke;
+	color: black;
+}
+.bgimg{
+	position: relative;
+	background-image: url(https://www.w3schools.com/w3images/pizza.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 90vh;
+	filter: grayscale(50%);
+}
+.opening-time{
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	padding: 8px 16px;
+}
+.opening-time-text{
+	font-size: 24px;
+	color: white;
+	background-color: black;
+	padding: 4px;
+	margin: 0;
+}
+.text-center{
+	position: absolute;
+	text-align: center;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+.hero_title{
+	font-size: 100px;
+	color: white;
+	margin: 0;
+}
+.hero_cta{
+	text-decoration-line: none;
+	color: white;
+	background-color: black;
+	font-size: 36px;
+	padding: 12px 16px;
+}
+.hero_cta:hover{
+	background-color: whitesmoke;
+	color: black;
+}
+.about_section{
+	background-color: #f44336;
+	color: white;
+	padding-bottom: 64px !important;
+	padding-bottom: 64px !important;
+	filter: grayscale(75%);
+	font-size: 32px;
+}
+.about_title{
+	text-align: center;
+	font-weight: 400;
+}
+.about_description{
+	font-size: 24px;
+}
+.second_description{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.chef_text{
+	font-weight: bold;
+}
+.the_chef_png{
+	width: 150px;
+	border-radius: 50%;
+}
+.about_section_img_time{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.opening_title_div{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.opening_hours_title{
+	font-size: 36px;
+}
+.row_section{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.first_row_section{
+	display: flex;
+}
+.first_row{
+	list-style: none;
+	font-size: 24px;
+}
+.second_row{
+	list-style: none;
+	font-size: 24px;
+}
+.row_list{
+	margin-bottom: 16px;
+}
+.contact_section{
+	background-color: dimgray;
+}
+.map_section{
+	width: 100%;
+}
+.map_img{
+	width: 100%;
+	filter: grayscale(75%);
+}
+.contact_info{
+	max-width: 1024px;
+	padding: 0 12px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.span_info_text{
+	background-color: black;
+}
+.contact_info_text{
+	color: white;
+	font-size: 24px;
+}
+.contact_info_text_imp{
+	color: white;
+	font-size: 32px;
+}
+.input{
+	font-family: "Amatic SC", sans-serif;
+	font-size: 24px;
+	margin-bottom: 16px;
+	padding-top: 16px;
+    padding-bottom: 16px;
+    border: 1px solid #ccc;
+    border-bottom: 1px solid lightgray;
+    width: 100%;
+}
+.contact_button{
+	font-family: "Amatic SC", sans-serif;
+	font-size: 24px;
+    text-transform: uppercase;
+    border: none;
+    background-color: white;
+    color: black;
+    padding: 8px 16px;
+    margin-top: 16px;
+    margin-bottom: 16px ;
+    cursor: pointer;
+	width: 100%;
+	margin-bottom: 64px;
+}
+.contact_button:hover{
+	background-color: lightgray;
+}
+.contact_form{
+	display: flex;
+	max-width: 1024px;
+	padding: 0 12px;
+	margin: auto;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.about_me{
+    padding-top: 32px;
+    padding-bottom: 32px;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+}
+.about_me_text{
+	color: white;
+	font-size: 32px;
+	margin: 0;
+}
+.about_section_margin{
+	max-width: 1024px;
+	margin: auto;
+}
