@@ -325,3 +325,11 @@ h1{
 	max-width: 1024px;
 	margin: auto;
 }
+.contact_info_title{
+	margin-top: 64px;
+	margin-bottom: 64px;
+	text-align: center;
+	font-size: 64px;
+	color: white;
+	font-weight: 400;
+}

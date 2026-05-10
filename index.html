@@ -34,9 +34,9 @@
 		<h1 class="section-title-text">The Menu</h1>
 	</div>
 	<div class="menu_section">
-		<button id="pizza_button" class="always_on_button" onclick="addActivePizza()">Pizza</button>
-		<button id="pasta_button" class="menu_button" onclick="addActivePasta()">Salads</button>
-		<button id="starter_button" class="menu_button" onclick="addActiveStarter()">Starter</button>
+		<button id="pizza_button" class="always_on_button" onclick="setActive('Pizza')">Pizza</button>
+		<button id="pasta_button" class="menu_button" onclick="setActive('Pasta')">Salads</button>
+		<button id="starter_button" class="menu_button" onclick="setActive('Starter')">Starter</button>
 	</div>
 	<div id="Pizza" class="pizza_assortiments">
 		<h1 class="title">
@@ -169,6 +169,7 @@
 			<img src="https://www.w3schools.com/w3images/map.jpg" alt="Map" class="map_img">
 		</div>
 		<div class="contact_info">
+			<h1 class="contact_info_title">Contact</h1>
 			<p class="contact_info_text">Find us at some address at some place or call us at 05050515-122330</p>
 			<p class="contact_info_text"><span class="span_info_text">FYI!</span> We offer full-service catering for any
 				event, large or small. We understand your needs and we will cater the food to satisfy the biggerst
@@ -189,67 +190,29 @@
 		<p class="about_me_text">Powered by <a href="https://github.com/codebyero" target="_blank"
 				style="color: white;">Ero</a></p>
 	</footer>
-	<script>
-		function addActivePizza() {
-			let x = document.getElementById('pizza_button');
-			x.style.display = "block";
-			x.classList.add("active");
-			let y = document.getElementById('Pizza')
-			y.style.display = "block";
-			y.classList.add("active");
-			let z = document.getElementById('pasta_button')
-			z.classList.remove("active")
-			let h = document.getElementById('starter_button')
-			h.classList.remove("active")
-			let k = document.getElementById('Pasta');
-			k.style.display = "none";
-			let l = document.getElementById('Starter');
-			l.style.display = "none";
-			let m = document.getElementById('pizza_button');
-			m.classList.remove('always_off_button')
-		}
-		function addActivePasta() {
-			let x = document.getElementById('pasta_button')
-			x.style.display = "block";
-			x.classList.add("active");
-			let y = document.getElementById('Pasta');
-			y.style.display = "block";
-			y.classList.add("active");
-			let t = document.getElementById("pizza_button")
-			t.classList.add("always_off_button")
-			let z = document.getElementById('pizza_button');
-			z.classList.remove("active");
-			let h = document.getElementById('starter_button')
-			h.classList.remove("active");
-			let k = document.getElementById('Pizza');
-			k.style.display = "none";
-			let l = document.getElementById('Starter');
-			l.style.display = "none";
-			let m = document.getElementById('pizza_button');
-			m.classList.add('always_off_button')
+<script>
+function setActive(category) {
+    const categories = ['Pizza', 'Pasta', 'Starter'];
 
-		}
-		function addActiveStarter() {
-			let x = document.getElementById('starter_button');
-			x.style.display = "block";
-			x.classList.add("active");
-			let y = document.getElementById('Starter');
-			y.style.display = "block";
-			y.classList.add("active");
-			let t = document.getElementById("pizza_button")
-			t.classList.add("always_off_button")
-			let z = document.getElementById('pizza_button');
-			z.classList.remove("active");
-			let h = document.getElementById('pasta_button')
-			h.classList.remove("active");
-			let k = document.getElementById('Pizza');
-			k.style.display = "none";
-			let l = document.getElementById('Pasta');
-			l.style.display = "none";
-			let m = document.getElementById('pizza_button');
-			m.classList.add('always_off_button')
-		}
-	</script>
+    categories.forEach(item => {
+        const button = document.getElementById(item.toLowerCase() + '_button');
+        const section = document.getElementById(item);
+
+        if (item === category) {
+            button.style.display = "block";
+            button.classList.add("active");
+            button.classList.remove("always_off_button");
+            section.style.display = "block";
+            section.classList.add("active");
+        } else {
+            button.classList.remove("active");
+            section.style.display = "none";
+            section.classList.remove("active");
+            if(item === 'Pizza') button.classList.add("always_off_button"); // keep your original pizza rule
+        }
+    });
+}
+</script>
 </body>
 
 </html>
